@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=BibliotecaVirtual
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment10.params=
+comment10.target=void\ prestarLibro()
+comment11.params=
+comment11.target=void\ devolverLibro()
+comment2.params=
+comment2.target=void\ mostrarMenu()
+comment3.params=opcion
+comment3.target=void\ procesarOpcion(int)
+comment4.params=
+comment4.target=void\ agregarLibro()
+comment5.params=
+comment5.target=void\ agregarUsuario()
+comment6.params=mensaje
+comment6.target=int\ leerEntero(java.lang.String)
+comment7.params=
+comment7.target=void\ mostrarLibros()
+comment8.params=
+comment8.target=void\ mostrarUsuarios()
+comment9.params=
+comment9.target=void\ mostrarPrestamos()
+numComments=12

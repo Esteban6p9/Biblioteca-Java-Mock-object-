@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Libro
+comment1.params=nombre\ autor\ genero
+comment1.target=Libro(java.lang.String,\ java.lang.String,\ Genero)
+comment2.params=
+comment2.target=java.lang.String\ getNombre()
+comment3.params=
+comment3.target=java.lang.String\ getAutor()
+comment4.params=
+comment4.target=Genero\ getGenero()
+comment5.params=
+comment5.target=boolean\ estaPrestado()
+comment6.params=prestado
+comment6.target=void\ setPrestado(boolean)
+comment7.params=
+comment7.target=java.lang.String\ toString()
+numComments=8

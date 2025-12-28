@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=GestorBiblioteca
+comment1.params=
+comment1.target=GestorBiblioteca()
+comment10.params=idPrestamo
+comment10.target=void\ devolverLibro(int)
+comment2.params=libro
+comment2.target=void\ agregarLibro(Libro)
+comment3.params=usuario
+comment3.target=void\ agregarUsuario(Usuario)
+comment4.params=
+comment4.target=void\ mostrarLibros()
+comment5.params=
+comment5.target=void\ mostrarUsuarios()
+comment6.params=
+comment6.target=boolean\ mostrarPrestamos()
+comment7.params=idUsuario\ idLibro
+comment7.target=void\ prestarLibro(int,\ int)
+comment8.params=idPrestamo
+comment8.target=Prestamo\ obtenerPrestamo(int)
+comment9.params=idUsuario\ idLibro
+comment9.target=boolean\ validarIndices(int,\ int)
+numComments=11
